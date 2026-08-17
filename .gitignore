@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+*.db
+*.sqlite3
+
+# Node & Frontend
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Data & Uploads (optional local storage)
+data/videos/upload_*
+data/violations/*.jpg
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
